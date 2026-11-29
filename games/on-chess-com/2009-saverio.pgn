@@ -1,0 +1,16 @@
+[Event "-"]
+[Site "Roma"]
+[Date "2009.04.12"]
+[White "Saverio"]
+[Black "Yury Fedorov"]
+[Result "0-1"]
+[Opening "Apertura Benko: Trasposizione Reti-AIR-Inglese, 1...e5"]
+[ECO "A00"]
+[PlyCount "40"]
+
+{ https://chessrank.org/ accuracy: 60.1% - 77.5% game rating: 200 - 1700 }
+{ https://www.chess.com/analysis/collection/friends-Q8nk6tJr/3VfdESb6V4/review }
+
+1.g3 e5 2.Nf3 Nc6 3.d3 d5 $201 4.b4 ? Bxb4+ 5.c3 Ba5 6.Ba3 Nge7 7.Nbd2 O-O 8.Rb1 
+Bxc3 9.Nxe5 Nxe5 10.f4 Ng4 11.Rb3 Ba5 12.Rb5 b6 13.h3 Ne3 14.Qb3 Bb7 15.h4 Re8 16.Bh3 
+N7f5 17.g4 Nd4 18.Rxd5 Bxd5 19.Rg1 Qxh4+ $201 20.Rg3 Qxg3+ 0-1
