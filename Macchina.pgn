@@ -1,0 +1,944 @@
+[Event "-"]
+[Site "-"]
+[Date "2008.??.??"]
+[White "Yura"]
+[Black "Toga"]
+[Result "0-1"]
+[EventDate "2008.??.??"]
+[Opening "Gambetto Lituano: Variante Svedenborg"]
+[ECO "C40"]
+[PlyCount "5"]
+
+1.e4 e5 2.Nf3 f5 3.Bc4  (3.Nxe5 Qf6 4.Nc4 fxe4 5.Nc3 Nc6 6.Qe2 Qe6 7.Ne3 Nf6 8.Qc4 
+a6 9.Qxe6+ dxe6 10.b3 Bc5 11.Bb2 O-O 12.O-O-O Bd7 13.Re1 Nd4 14.Ne2 Nf5 15.h3 Nd5 
+16.a3 Nfxe3 17.fxe3 Bd6 18.Nc3 Nxc3 19.dxc3 Rf2 20.Re2 Rf5 21.c4 Raf8 22.Re1 Rf2 
+23.b4 Ba4 ) 0-1
+
+[Event "-"]
+[Site "-"]
+[Date "2008.05.12"]
+[White "Yura"]
+[Black "Capa"]
+[Result "1-0"]
+[Opening "Philidor: ControGambetto Philidor"]
+[ECO "C41"]
+[PlyCount "101"]
+
+1.e4 e5 2.Nf3 d6 3.d4 f5 4.exf5 Bxf5 5.dxe5 Be4 6.exd6 Bxd6 7.Be2 Bb4+ 8.Bd2 Bxf3 
+9.Bxf3 Qe7+ 10.Qe2 Qxe2+ 11.Bxe2 Bxd2+ 12.Nxd2 Nf6 13.Bf3 Nc6 14.Bxc6+ bxc6 15.Nc4 
+Rd8 16.O-O Ne4 17.Rfe1 Rd4 18.Na5 c5 19.Nc6 Rc4 20.Nxa7 Rd4 21.Nc6 Rc4 22.Rad1 O-O 
+23.Ne7+ Kh8 24.b3 Rb4 25.c4 Nxf2 26.Nd5 Nxd1 27.Nxb4 cxb4 28.Rxd1 c5 29.Rd7 g5 30.Rc7 
+Rf5 31.Re7 h5 32.Re2 g4 33.g3 Rf8 34.Rf2 Rxf2 35.Kxf2 Kg8 36.Ke3 Kh8 37.Ke4 Kg8 
+38.Kd5 Kh8 39.Kxc5 h4 40.gxh4 Kg8 41.Kxb4 Kh8 42.c5 Kg8 43.c6 Kh8 44.c7 g3 45.hxg3 
+Kg8 46.c8=Q+ Kh7 47.Qg4 Kh8 48.Qg5 Kh7 49.h5 Kh8 50.h6 Kh7 51.Qg7+ *
+
+[Event "-"]
+[Site "-"]
+[Date "2008.05.15"]
+[White "Yura"]
+[Black "Capa"]
+[Result "1-0"]
+[Opening "Giuoco Piano: 4.O-O Cf6 5.Cc3"]
+[ECO "C50"]
+[PlyCount "53"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.Nc3 Nf6 5.O-O Bb4 6.Nd5 Nxe4 7.Nxb4 Nxb4 8.Nxe5 d5 
+9.Bd3 Nxd3 10.Nxd3 Bf5 11.Re1 Qf6 12.Nb4 Qd4 13.c3 Qxf2+ 14.Kh1 O-O-O 15.Rf1 Nxc3 
+16.dxc3 Bc2 17.Nxc2 Qc5 18.Qg4+ f5 19.Qxf5+ Kb8 20.Be3 Qb5 21.Nb4 Rhe8 22.Bf4 Re4 
+23.Rad1 Qc4 24.Nxd5 Rxd5 25.Qf8+ Re8 26.Qxe8+ Rd8 27.Qxd8+ *
+
+[Event "Non è finita"]
+[Site "-"]
+[Date "2008.05.06"]
+[White "Capa?"]
+[Black "Yura?"]
+[Result "*"]
+[Opening "Partita di Donna: 3.g3 c6"]
+[ECO "D02"]
+[PlyCount "30"]
+
+1.Nf3 d5 2.g3 Nf6 3.Bg2 c6 4.d4 Bf5 5.b3 Qa5+ 6.Bd2 Qb6 7.O-O Be4 8.c4 dxc4 9.bxc4 
+e5 10.dxe5 Ng4 11.Be3 Nxe3 12.fxe3 Qxe3+ 13.Kh1 Bc5 14.Nbd2 Bf5 15.Rb1 Bxb1 *
+
+[Event "-"]
+[Site "Voghera"]
+[Date "2008.11.22"]
+[White "ChessPartner"]
+[Black "Yura"]
+[Result "0-1"]
+[BlackELO "1018"]
+[WhiteTitle "Strong"]
+[EventDate "2007.??.??"]
+[Opening "Gambetto di donna accettato"]
+[ECO "D20"]
+[FEN "8/8/8/B7/4n1k1/6p1/4p1K1/8 b - - 1 1"]
+[PlyCount "33"]
+
+1...Kf4 2.Bc7+ Ke3 3.Ba5 Nd2 4.Bb6+ Kd3 5.Bf2 gxf2 6.Kxf2 Ne4+ 7.Ke1 Nc3 8.Kf2 Kd2 
+9.Kf3 e1=Q 10.Kf4 Qe4+ 11.Kg5 Qf3 12.Kg6 Qf4 13.Kg7 Qf5 14.Kh6 Ne4 15.Kg7 Ng5 16.Kg8 
+Qh7+ 17.Kf8 Qf7+ 0-1
+
+[Event "-"]
+[Site "-"]
+[Date "2008.11.23"]
+[White "Yura"]
+[Black "Battle Chess (Novice)"]
+[Result "1-0"]
+[Opening "Alekhine: Variante Mokele Mbembe (Bücker)"]
+[ECO "B02"]
+[PlyCount "125"]
+
+1.e4 Nf6 2.e5 Ne4 3.d4 Nc6 4.Be3 Nb4 5.c3 Nd5 6.Qe2 e6 7.Nd2 f5 8.Nxe4 fxe4 9.g3 
+Be7 10.Bg2 Nxe3 11.Qxe3 O-O 12.Bxe4 d5 13.Bg2 Bg5 14.f4 Be7 15.Nf3 Rf7 16.O-O-O 
+Bd7 17.h4 Ba4 18.b3 Ba3+ 19.Kc2 Bb5 20.Ng5 Re7 21.Bh3 Qd7 22.Bf1 Rd8 23.Bd3 h5 24.Bg6 
+c5 25.Bxh5 Qc6 26.Bg4 cxd4 27.Rxd4 Bc5 28.Bxe6+ Rxe6 29.Nxe6 Qxe6 30.b4 Qg6+ 31.Kb2 
+Bxd4 32.cxd4 Bd7 33.Qb3 Bf5 34.Rc1 Bd3 35.Rc3 Be4 36.Qa4 Qb6 37.Rc5 Qg6 38.Qb3 Rd7 
+39.b5 Qe8 40.a4 Rf7 41.Qc3 Rf8 42.Rc7 Rf7 43.Rc8 Qf8 44.Rxf8+ Rxf8 45.Qc7 g5 46.hxg5 
+a6 47.Qxb7 axb5 48.Qxb5 Kf7 49.a5 Ke6 50.a6 Rf7 51.Qb6+ Ke7 52.a7 Rf8 53.Qb4+ Kf7 
+54.Qxf8+ Kxf8 55.a8=Q+ Ke7 56.Qc8 Bd3 57.f5 Bc4 58.g6 Bf1 59.g7 Ba6 60.Qe6+ Kd8 
+61.g8=Q+ Kc7 62.Qa8 Bc4 63.Qec6+ 1-0
+
+[Event "Computer chess game"]
+[Site "-"]
+[Date "2011.02.17"]
+[Round "2"]
+[White "Yura"]
+[Black "Schreder for Windows Mobile"]
+[Result "*"]
+[BlackELO "1700"]
+[Opening "Spagnola: Variante dei Quattro Cavalli (Tarrasch)"]
+[ECO "C77"]
+[Variation "Closed, 8.h3 Bb7 9.d3 d6"]
+[PlyCount "126"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6 4.Nc3 a6 5.Ba4 Be7 6.a3 b5 7.Bb3 Bc5 8.O-O Bb7 9.Re1 
+Ng4 10.Re2 Qf6 11.Nd5 Qd6 12.d3 Na5 13.Ne3 Nxb3 14.cxb3 Nxe3 15.Bxe3 Bxe3 16.Rxe3 
+O-O 17.b4 Rfe8 18.Qb3 h6 19.Rc1 Qb6 20.Re2 c6 21.Rd2 d6 22.Re1 Bc8 23.Kf1 Bg4 24.Re3 
+Re7 25.h3 Be6 26.Qc3 Rae8 27.Rc2 Rc8 28.Rd2 f5 29.exf5 Bxf5 30.d4 e4 31.Nh4 Rf8 
+32.Nxf5 Rxf5 33.Rde2 Rf4 34.g3 Rf8 35.Rxe4 Rxe4 36.Rxe4 Qb7 37.Qb3+ Kh8 38.Re2 Qa7 
+39.Rd2 Qd7 40.Kg2 Re8 41.Qd1 Qf5 42.Re2 Rf8 43.Qc2 Qf3+ 44.Kh2 h5 45.Kg1 h4 46.Qe4 
+hxg3 47.Qxf3 Rxf3 48.Re6 gxf2+ 49.Kf1 Rxh3 50.Rxd6 Rh2 51.Rxc6 Kg8 52.Rxa6 Kf7 53.Rc6 
+Ke7 54.Rc3 Rh4 55.b3 Rh2 56.a4 g6 57.axb5 Ke6 58.b6 Kd5 59.b7 Rh8 60.Rc8 Rh1+ 61.Kxf2 
+Rh2+ 62.Kg3 Rd2 63.b8=Q Rd3+ *
+
+[Event "-"]
+[Site "Android di Luca"]
+[Date "2011.02.18"]
+[Round "1"]
+[White "Yura"]
+[Black "Android Chess"]
+[Result "1-0"]
+[BlackELO "1000"]
+[Opening "Scandinava: 2...Dxd5 3.Cc3"]
+[ECO "B01"]
+[PlyCount "35"]
+
+1.e4 d5 2.exd5 Qxd5 3.Nc3 $201 3...Qd4 4.Nf3 Qc5 5.d4 Qf5 6.Bd3 Qe6+ 7.Be3 g6 8.O-O 
+Nf6 9.Re1 Qg4 10.h3 Qe6 11.Bf4 Qc6 12.Bb5 Ng4 13.Bxc6+ Nxc6 14.hxg4 b5 15.Bxc7 a6 
+16.d5 g5 17.dxc6 Bd7 18.Qxd7+ $201 1-0
+
+[Event "-"]
+[Site "Windows Mobile"]
+[Date "2011.02.18"]
+[Round "1"]
+[White "Yura"]
+[Black "Schreder for Mobile"]
+[Result "*"]
+[BlackELO "1500"]
+[Opening "Difesa Owen: 2.d4 Ab7"]
+[ECO "B00"]
+
+1.e4 b6 2.d4 Bb7 3.Nc3 e6 4.Nf3 Bb4 $201 5.Bd2 f5 6.exf5 Bxc3 7.Bxc3 exf5 8.Qe2+ 
+Qe7 9.Qxe7+ Nxe7 10.Nh4 Be4 11.O-O-O Kf7 12.Bd3 Nbc6 13.f3 Bxd3 14.Rxd3 a5 15.f4 
+Nb4 16.Bxb4 axb4 17.Kb1 h5 18.Nf3 Rhe8 19.Re3 Nd5 20.Rxe8 Rxe8 21.Ne5+ Ke6 22.Re1 
+Nxf4 $201 23.Nd3+ Ne2 24.Rxe2+ Kf7 25.Rxe8 Kxe8 $201 26.Nxb4 Ke7 27.Nd5+ Kd6 28.c4 
+h4 29.Nf4 c5 30.d5 g5 31.Nh3 g4 32.Nf4 Ke5 33.g3 hxg3 34.hxg3 Ke4 35.Kc2 Kf3 36.Nh5 
+Ke3 37.Kc3 d6 38.b4 cxb4+ 39.Kxb4 Kd3 40.a4 Ke3 41.Kb5 Kd4 42.Nf4 Ke4 43.Kxb6 Ke5 
+44.a5 Kf6 $201 *
+
+[Event "-"]
+[Site "-"]
+[Date "2013.10.29"]
+[White "Yury Fedorov"]
+[Black "Computer Player (Chenard)"]
+[Result "1-0"]
+[Opening "Spanish: Berlin Defence"]
+[ECO "C65"]
+[SetUp "0"]
+[PlyCount "145"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6 4.Bxc6 dxc6 $201 5.Nc3 Bc5 6.Nxe5 Qd4 7.Nd3 Bd6 8.Qf3 
+O-O 9.O-O Re8 10.Re1 Bg4 11.Qe3 Qxe3 12.Rxe3 Nd7 13.b3 Rad8 14.f3 Be6 15.Bb2 Rf8 
+16.g3 Nc5 17.Kf2 Nxd3+ 18.Rxd3 Bc5+ 19.Ke2 Bd4 20.Ba3 Rfe8 21.Rf1 c5 22.Nb5 c6 23.Nxd4 
+cxd4 24.Bc5 Bh3 25.Rf2 b6 26.Bxd4 Rd5 27.Kd1 Ra5 28.a4 f5 29.exf5 Bxf5 30.Re3 Rxe3 
+31.dxe3 Rd5 32.Rd2 c5 33.Bc3 Be6 34.Rxd5 Bxd5 35.e4 Bc6 36.Ke2 Be8 37.Be5 c4 38.Bb8 
+cxb3 39.cxb3 a6 40.Ba7 Bf7 41.Bxb6 Bxb3 42.a5 g5 43.Bd8 h6 44.Ke3 Kf7 45.Kd4 Bd1 
+46.f4 gxf4 47.gxf4 Ke8 48.Bb6 Ke7 49.Ke5 Ba4 50.f5 Bc6 51.h4 Bb5 52.f6+ Kf7 53.Bc5 
+Kg6 54.Ke6 Bc4+ 55.Ke7 h5 56.e5 Kf5 57.Bd6 Bd5 58.f7 Bxf7 59.Kxf7 Kg4 60.Be7 Kf4 
+61.e6 Ke4 62.Bg5 Kd5 63.e7 Kc5 64.e8=Q Kc4 65.Qd7 Kc5 66.Be3+ Kc4 67.Qd4+ Kb5 68.Qc5+ 
+Ka4 69.Qb6 Ka3 70.Bd2 Ka2 71.Bc3 Ka3 72.Qb2+ Ka4 73.Qb4+ 1-0
+
+[Event "AI Factory's Chess"]
+[Site "Android Device"]
+[Date "2013.10.30"]
+[Round "1"]
+[White "Yury Fedorov"]
+[Black "Cpu (5)"]
+[Result "1-0"]
+[Opening "Russian Game: 3.Nxe5 d6"]
+[ECO "C42"]
+[PlyCount "63"]
+
+1.e4 e5 2.Nf3 Nf6 3.Nxe5 d6 $201 4.Nd3 Nxe4 5.Qf3 Nf6 6.g3 Nc6 7.Bg2 Nd4 8.Qe3+ 
+Qe7 9.Qxe7+ Bxe7 10.Na3 d5 11.c3 Nc6 12.b4 Bf5 13.Nc5 b6 14.Nb3 O-O 15.O-O Bd3 16.Re1 
+Bd6 17.Re3 Bf5 18.d4 a5 19.bxa5 bxa5 20.Nc5 Rab8 21.Nb3 a4 22.Nc5 Ra8 23.Nb5 Bxc5 
+24.dxc5 Ra5 25.Nxc7 Rd8 26.Ba3 Rd7 27.Bb4 Rxc7 28.Bxa5 Nxa5 29.Bxd5 Rxc5 30.Rae1 
+$201 30...Rxd5 ??  (30...g6 ) 31.Re8+ Nxe8 32.Rxe8+ 1-0 {} 
+
+[Event "-"]
+[Site "-"]
+[Date "2008.05.30"]
+[White "Nokia Chess Master"]
+[Black "Yura"]
+[Result "0-1"]
+[Opening "Partita di Donna: 2.Cf3 g6"]
+[ECO "D02"]
+[PlyCount "124"]
+
+1.d4 d5 2.Nf3 g6 3.Nc3 Bg7 4.Bf4 a6 5.e4 dxe4 6.Nxe4 Nf6 7.Bd3 Bf5 8.Nc3 Bxd3 9.cxd3 
+Nh5 10.Be5 f6 11.Bg3 Nxg3 12.fxg3 f5 13.Qb3 b6 14.d5 Nd7 15.d4 Nf6 16.O-O Qd6 17.a4 
+O-O-O 18.Rae1 Ne4 19.Nxe4 fxe4 20.Rxe4 Qxd5 21.Qxd5 Rxd5 22.Rxe7 Bxd4+ 23.Nxd4 Rxd4 
+24.b3 Rd7 25.Rxd7 Kxd7 26.h4 Re8 27.Rd1+ Kc6 28.Rc1+ Kb7 29.b4 Re4 30.Rb1 Ka7 31.Kf2 
+a5 32.bxa5 Rxa4 33.axb6+ cxb6 34.Ke3 Ka6 35.Rc1 Kb7 36.Rd1 Ra7 37.Rd7+ Ka6 38.Rxa7+ 
+Kxa7 39.g4 b5 40.g5 b4 41.Kd4 Kb6 42.Kc4 Ka5 43.g4 Ka4 44.Kd4 b3 45.Kc3 Ka3 46.Kd2 
+b2 47.Kc2 Ka2 48.Kc3 b1=Q 49.Kd4 Qe1 50.h5 Qe2 51.hxg6 hxg6 52.Kd5 Qe3 53.Kd6 Qe4 
+54.Kc5 Qd3 55.Kb4 Qc2 56.Kb5 Ka3 57.Kb6 Ka4 58.Ka7 Qc6 59.Kb8 Qd7 60.Ka8 Kb5 61.Kb8 
+Kb6 62.Ka8 Qb7+ 0-1
+
+[Event "Camping Ancora - Pasqua 2010"]
+[Site "Cellulare"]
+[Date "2010.04.08"]
+[White "Yura"]
+[Black "Chessmaster"]
+[Result "*"]
+[Opening "Siciliana: 2...e6 3.Cc3"]
+[ECO "B40"]
+[PlyCount "89"]
+
+1.e4 c5 2.Nf3 e6 3.Nc3  {qui più giocata è d4 } 3...Be7 $201  {mossa fuori apertura
+} 4.Bd3 Nc6 5.O-O ! Nf6  {molto più forte e5 } 6.b3 O-O !  {ancora la mossa megliore
+è e5 } 7.Bb2 d6 8.a3 !  {buona mossa, ma perso tutta l'iniziativa } 8...Bd7 $201 9.Re1 
+?!  {iniziativa passa ad avversario } 9...Ne5 10.Nxe5 !  {e recupero l'iniziativa
+} 10...dxe5 11.Nb5 Qb8 12.Ra2 ?! $201  {la più forte è a4 } 12...Rd8 13.Qa1 ! Bxb5 
+14.Bxb5 ! Rxd2 $201 15.Re2 ?  {non solo perdo l'iniziativa, ma anche vado in svantaggio
+di un pedone } 15...Rxe2 16.Bxe2 Nxe4 $201 17.Bxe5 ?  {l'unica mossa che riesce di
+contenere l'iniziativa di nero è Ad3 } 17...Qf8 18.c4 f6 19.Bf4 Rd8 20.Bf3 ! e5 
+21.Be3 !  {ritorno alla parità, ma c'è mossa ancora più forte: Axe5 } 21...Nd6 22.Bxc5 
+! b6 23.Bd5+ ! Nf7 24.Be3 !  {bianco riprende l'iniziativa } 24...b5 $201 25.Rd2 
+!! Rc8  {molto più forte è cxb5} $201 26.Qc1 ?! bxc4 27.Bxc4 ! Ra8 28.a4 ! a5 29.Rd5 
+Qe8 30.Bd2 ! e4 31.Bxa5 ! Rc8 32.Qd2 Rc6 33.Rd7 $201 33...Rxc4  {è una mossa forte,
+ma non fa l'altro che crollare svantaggio a -3 punti } 34.bxc4 Ne5 $201 35.Rc7 ?! Qf7 
+$201  (35...Nd3  {miglior risposta del nero che riduce svantaggio a 1,5} ) 36.Qd5 
+?!  (36.Rc8+  {finisce la partita per il nero} ) 36...Qxd5 37.cxd5 Bd6 38.Rb7 ! f5 
+39.Bc7 !! Bxc7 40.Rxc7 f4 41.d6 !! Kf8 42.a5 !! Kg8 $201  {scaccomatto in 9 mosse} 43.a6 
+Kf8 44.a7 e3 45.a8=R+ *
+
+[Event "-"]
+[Site "-"]
+[Date "2010.04.29"]
+[White "Yura"]
+[Black "ChessMaster - principiante"]
+[Result "1-0"]
+[Opening "Giuoco Piano: 4.O-O Cf6 5.Cc3"]
+[ECO "C50"]
+[PlyCount "81"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.O-O Nf6 5.Nc3 O-O $201 6.b3 d6 7.Bb2 Bd7 8.a3 ! Na5 
+9.Be2 ! Nc6 10.b4 ! Bd4 11.Nxd4 ! Nxd4 12.Bc4 ! Be6 13.Bxe6 ! Nxe6 14.d3 ! Nd4 15.Ne2 
+!! Nxe2+ 16.Qxe2 $7 c6 $201 17.Rfd1 Rb8 18.d4 !! exd4 19.Bxd4 !! Re8 20.f3 !! d5 
+21.Bxa7 ! Ra8 22.Bc5 !! b6 23.Bf2 !! Ra7 24.e5 Ra8 25.Bd4 ! Ra4 26.Qf2 ! Nd7 $201 27.f4 
+!!  (27.Qg3 Ra6 28.e6 Rxe6 29.Qxg7+ $201 ) 27...b5 28.Rd3 !! Qc7 29.Re1 !! Ra6 $201 30.Qd2 
+Raa8 31.Qc3 Ra4 32.e6 Rxe6 33.Rxe6 !! fxe6 34.Bxg7 Qa7+ 35.Re3 !  (35.Bd4 !!  { e
+il nero è spacciato} 35...Rxa3 36.Qxc6 Nf8 37.Bxa7 $201 ) 35...Qb6 36.Kf2 c5 37.bxc5 
+Rxf4+ 38.Ke2 ?  (38.Kg3  {l'unica mossa che garantisce vantaggio} ) 38...Nxc5 39.Rf3 
+Ne4 40.Qe5 Rg4  (40...Rxf3 41.Kxf3 Qf2+  {semplice sequenza che rovesciava tutto} ) 41.Rf8+ 
+$201 1-0
+
+[Event "-"]
+[Site "Cellulare Nokia Navigator"]
+[Date "2010.04.30"]
+[White "ChessMaster - Beginner"]
+[Black "Yura"]
+[Result "0-1"]
+[Opening "Sicilian: Open, 2...Nc6, 4...d6"]
+[ECO "B32"]
+[Time "14:13:42"]
+[Variation "Accelerated Fianchetto, Modern, 6.Be3 Nf6 7.Nxc6 bxc6"]
+[TimeControl "300+5"]
+[Termination "normal"]
+[WhiteType "human"]
+[BlackType "human"]
+[PlyCount "68"]
+
+1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nc6 $201  (4...Nf6  {continuazione più diffusa} ) 5.Be3 
+Nf6 ! 6.Nxc6 bxc6 7.Bd3 g6 8.O-O Bg7 !! 9.Nc3 O-O ! 10.a4 Bb7 11.a5 a6 12.Bb6 Qd7 
+!! $201 13.Be3 c5 14.Re1 Bc6 ! 15.Ra2 Rfb8 !  (15...Ng4  {andrei a mezzo punto di
+vantaggio} ) 16.Bf4 Rb4 ! 17.Be3 Qb7 ! 18.b3 Nxe4 !! $201 19.Nxe4 Bxe4 !! 20.Bxe4 
+Rxe4 !! 21.c4 Qb4 22.Ra4 Qc3 !! 23.Re2 Rb8 !! 24.Ra3 Bd4 !! 25.Rc2 Qb4 !! 26.Ra4 
+Qxb3 !! 27.Bxd4 $201 27...Qxa4 !  ( {continuazione più forte è} 27...Rxd4 28.Qc1 
+Qxa4 ) 28.Bc3 Rxc4 !! 29.Qe2 Kf8  ( {scaccomatto in 9-10 mosse} 29...Rb1+ 30.Be1 
+Rxc2 ) 30.Bg7+ Kxg7 !! 31.Rxc4 Rb1+ !!  {scaccomatto in 4 mosse } 32.Rc1 Rxc1+ !! 33.Qf1 
+Qc4 !  (33...Rxf1+ 34.Kxf1 Qd1+ ) 34.Qxc1 Qxc1+ $201 0-1
+
+[Event "-"]
+[Site "Cellulare Nokia Navigator"]
+[Date "2010.04.30"]
+[White "Yura"]
+[Black "ChessMaster - Apprentice"]
+[Result "1-0"]
+[Opening "Caro-Kann: Classica, 1.e4 c6 2.d4 d5 3.Cc3 dxe4 4.Cxe4 Af5"]
+[ECO "B18"]
+[PlyCount "103"]
+
+1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Bf5 $201 5.Nc3 Nf6 6.Nf3 Nbd7 7.Bd3 Bxd3 8.Qxd3 
+e6 9.O-O Bd6 10.Bd2 O-O 11.Ng5 Qc7 12.Nf3 Rad8 13.Ne4 $201 13...Bxh2+ 14.Nxh2 Nxe4 
+15.Qxe4 Nf6 16.Qd3 Nd5 17.c4 Nf6 18.Rae1 c5 19.Be3 cxd4 20.Bxd4 Rd7 21.Qc3 e5 22.Bxe5 
+Qd8 $201 23.Bxf6 Qxf6 24.Qxf6 gxf6 25.Re2 Rc8 26.b3 f5 27.Rfe1 f4 28.Re8+ Rxe8 29.Rxe8+ 
+Kg7 30.Re2 Rd1+ 31.Nf1 f5 32.Rd2 Rxd2 33.Nxd2 Kf6 34.f3 Ke5 35.Kf2 h5 36.Ke2 h4 
+37.Kd3 Kf6 38.Kd4 Ke6 $201 39.b4 ! Kf6 40.c5 Ke6 41.Nc4 Kf6 42.Nd6 a5 43.bxa5 h3 
+44.gxh3 Ke6 45.Nxb7 Kf6 46.c6 Ke6 47.Kc5 Ke5 48.c7 Ke6 49.c8=Q+ Kf6 50.Qg8 Ke5 51.Qg7+ 
+Ke6 52.Nd8+ $201 1-0
+
+[Event "-"]
+[Site "Nokia Navigator"]
+[Date "2010.05.08"]
+[White "Chessmaster"]
+[Black "Yura"]
+[Result "*"]
+[Opening "Bogo-Indiana: 4.Ad2"]
+[ECO "E11"]
+[PlyCount "50"]
+
+1.d4 Nf6 2.c4 e6 3.Nf3 Bb4+ 4.Bd2 Nc6 5.Bxb4 Nxb4 6.a3 Nc6 7.d5 exd5 8.cxd5 Na5 
+9.Qa4 b6 10.b4 Nc4 11.e3 Nd6 12.Bd3 Bb7 13.O-O Bxd5 14.Nc3 Bxf3 15.gxf3 Nh5 16.Ne4 
+Nxe4 17.Bxe4 Qg5+ 18.Kh1 c6 19.f4 Qe7 20.Bf3 Nf6 21.Kg1 O-O 22.Qc2 Rfe8 23.Bg2 Qe6 
+24.f5 Qe5 25.Rab1 a5 $201  {poi cellulare si è bloccato} *
+
+[Event "Slow Chess Game"]
+[Site "-"]
+[Date "2010.05.10"]
+[White "Yura"]
+[Black "ChessMaster Livello 3"]
+[Result "1-0"]
+[Opening "Francese: Tarrasch, Chiusa, 4...Cfd7"]
+[ECO "C05"]
+[Time "14:07:08"]
+[TimeControl "300+5"]
+[Current "Ply "54""]
+[PlyCount "147"]
+
+1.e4 e6 2.d4 d5 3.Nd2 Nf6 4.e5 Nfd7 5.Ngf3 Be7 6.Bd3 O-O 7.O-O Nc6 8.c4 dxc4 9.Bxc4 
+Nb6 10.b3 Nxc4 11.Nxc4 Bd7 12.Bb2 a5 13.Re1 b5 14.Na3 Rb8 15.Nc2 a4 16.bxa4 bxa4 
+17.Ba3 Bxa3 18.Nxa3 Rb4 19.Rb1 Rxb1 20.Nxb1 Qa8 21.Nc3 a3 22.Re3 Rb8 23.Re2 Rb2 
+24.Rxb2 axb2 25.Qb3 Qb8 26.Qxb8+ Nxb8 27.Nd2 Nc6 28.Ne2 f6 29.exf6 gxf6 30.f3 Kf7 
+31.Kf2 h5 32.Ke3 h4 33.a3 Kg6 34.Nc3 Kf5 35.Nd1 h3 36.g3 e5 37.dxe5 b1=Q 38.Nxb1 
+Kxe5 39.Nf2 Be6 40.a4 Bf5 41.Nc3 Be6 42.f4+ Kd6 43.Nfe4+ Ke7 44.Kf3 f5 45.Nf2 Nd4+ 
+46.Ke3 Nc2+ 47.Kd2 Nd4 48.Ke3 Nc2+ 49.Ke2 Nd4+ 50.Kd3 Nf3 51.Nxh3 Nxh2 52.Ng5 c5 
+53.Nxe6 Kxe6 54.Kc4 Nf1 55.Ne2 Kd6 56.Kb5 Ne3 57.a5 c4 58.a6 Kd5 59.a7 Ke6 60.a8=Q 
+Kf6 61.Qe8 Ng4 62.Nd4 Nh6 63.Qe6+ Kg7 64.Nxf5+ Nxf5 65.Qxf5 c3 66.g4 c2 67.Qxc2 
+Kf6 68.Qc6+ Ke7 69.g5 Kf7 70.Qf6+ Ke8 71.Qd6 Kf7 72.g6+ Kg8 73.Qe7 Kh8 74.Qf8+ $201 1-0
+
+[Event "-"]
+[Site "Nokia Navigator"]
+[Date "2010.05.09"]
+[White "Yura"]
+[Black "ChessMaster Apprentice 3"]
+[Result "1-0"]
+[Opening "Caro-Kann: Classica, 6.Cf3"]
+[ECO "B18"]
+[PlyCount "133"]
+
+1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Bf5 5.Ng3 Bg6 6.Nf3 $201 6...Qa5+ 7.c3 Nf6 8.Ne5 
+Nbd7 9.Nxg6 hxg6 10.Bc4 b5 11.Bb3 Rd8 12.O-O Ne5 13.Qe2 Ned7 14.Re1 e6 15.Bg5 Bd6 
+16.Qf3 Bxg3 17.Qxg3 O-O 18.Re3 Rfe8 19.Rae1 b4 20.Qh4 bxc3 21.Rh3 Kf8 22.Qh8+  (22.bxc3 
+c5 23.dxc5 Nxc5 ??  {scacco matto in 3 mosse } 24.Bxf6 gxf6 25.Qxf6 Nxb3 26.Rh8+ 
+$201 ) 22...Ke7 23.Bxf6+ gxf6 $201 24.Qh6 ? cxb2 25.Rb1 Rh8 26.Qe3 Rxh3 27.Qxh3 
+Qd2 28.Qe3 !! Qxe3 29.fxe3 c5 30.Rxb2 cxd4 31.exd4 Kd6 32.Kf2 Rc8 33.Rc2 Rxc2+ 34.Bxc2 
+Kd5 35.Ke3 f5 36.Bb3+ Kd6 37.Kf4 f6 38.g4 g5+ 39.Kf3 fxg4+ 40.Kxg4 a5 41.h4 gxh4 
+42.Kxh4 f5 43.Kg5 Nb6 44.Kf6 Nd5+ 45.Kg5 Kc6 46.Ba4+ Kc7 47.Bb3 Kd6 48.Kh4 f4 ? 49.Kg4 
+Kc6 50.Kf3 a4 ? 51.Bxa4+ Kc7 52.Bb3 Kc6 53.a4 !! Kd6 $201 54.a5 Kc6 55.a6 ? Kd6 
+??  ( {pareggia} 55...Nb4 ) 56.Bxd5 Kxd5 57.a7 e5 58.dxe5 Kxe5 59.a8=Q Kf5 60.Qe4+ 
+Kf6 61.Qd5 Kg7 62.Qe6 Kf8 63.Qd7 Kg8 64.Kxf4 Kf8 65.Kf5 Kg8 66.Kg6 Kf8 67.Qf7+ $201 1-0
+
+[Event "-"]
+[Site "Nokia Navigator"]
+[Date "2010.05.10"]
+[White "Yura"]
+[Black "ChessMaster Disciple 4"]
+[Result "1-0"]
+[Opening "Philidor: Hanham Migliorata, Variante Larobok"]
+[ECO "C41"]
+[PlyCount "59"]
+
+1.e4 e5 2.Nf3 d6 3.d4 Nf6 4.Nc3 Nbd7 5.Bc4 Be7 $201 6.Ng5 O-O 7.Bxf7+ Rxf7 8.Nxf7 
+ ( {meglio} 8.Ne6 Qe8 9.Nxc7 Qd8 10.Nxa8 $201 ) 8...Kxf7 9.dxe5 Nxe5 10.Bg5 Nc4 
+11.b3 Kg6 12.Bh4 Ne5 13.O-O Kh6 14.Qd2+ Kg6 15.Qg5+ Kf7 16.f4 !! Nc6 17.e5 Nd5 18.Qh5+ 
+Kg8 19.Bxe7 Ndxe7 20.exd6 cxd6 21.Rae1 Qb6+ 22.Rf2 Bd7 23.Nd5 !! Qd8 24.Rfe2 Nf5 
+25.g4 Nfd4 26.Ne7+ Nxe7 27.Rxe7 Nf3+ 28.Kf2 Nxe1 ??  (28...Qf8 ) 29.Qf7+ Kh8 30.Qxg7+ 
+$201 1-0
+
+[Event "-"]
+[Site "Nokia Navigator"]
+[Date "2010.05.11"]
+[White "Yura"]
+[Black "ChessMaster 4"]
+[Result "1-0"]
+[Opening "Vienna: Smyslov, 3...Ac5 4.Ag2 O-O"]
+[ECO "C26"]
+[PlyCount "107"]
+
+1.e4 e5 2.Nc3 Nf6 3.g3 Bc5 4.Bg2 O-O 5.Nf3 d6 $201 6.O-O Bg4 7.h3 Bxf3 8.Qxf3 Nc6 
+9.d3 Nd4 10.Qd1 c6 11.Be3 Ne6 12.Qd2 Bxe3 13.Qxe3 Nd4 14.Rac1 Qb6 15.b3 Qa5 16.Qe1 
+$201 16...Nb5 ??  (16...Qxc3 17.Qxc3 Ne2+ ) 17.Nxb5 Qxe1 18.Rfxe1 cxb5 19.b4 Rac8 
+20.c3 Rc7 21.Rc2 Rfc8 22.Rec1 Rc6 23.Bf1 d5 24.f3 dxe4 25.fxe4 Nh5 26.Kg2 Rg6 27.g4 
+Nf4+ 28.Kg3 Rd8 29.Rd1 Rgd6 30.Rcd2 Rc6 31.c4 bxc4 32.dxc4 Rf8 33.Rd8 h5 34.R8d7 
+Rb6 35.b5 hxg4 36.hxg4 Rb8 37.Rc7 Ne6 38.Rcd7 Nc5 $201 39.Rd8+ !! Rxd8 40.Rxd8+ 
+Kh7 41.Bg2 Re6 42.Ra8 a6 43.bxa6 Rxa6 44.Rxa6 Nxa6 45.Bf1 Nb4 46.a4 Kg6 $201 47.c5 
+!! Kf6 48.Bb5 !! Nc6 ?? $201 49.Bxc6 bxc6 50.a5 Ke7 51.a6 f5 52.gxf5 g6 53.fxg6 
+Kf6 54.a7  {scaccomatto in 7 mosse} $201 1-0
+
+[Event "-"]
+[Site "Nokia Navigator"]
+[Date "2010.05.12"]
+[White "ChessMaster 3"]
+[Black "Yura"]
+[Result "0-1"]
+[Opening "Spagnola: Classica, 4.c3"]
+[ECO "C64"]
+[PlyCount "116"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bb5 Bc5 4.c3 a6 $201 5.Bc4 h6 6.O-O Nf6 7.b4 Ba7 8.d3 b5 9.Bb3 
+O-O 10.Bd2 Bb7 11.Na3 Re8 12.Nc2 d5 13.exd5 Nxd5 14.Re1 Nf6 $201 15.Bxf7+ Kxf7 16.Qe2 
+Qe7 17.Nxe5+ Qxe5 18.Qxe5 Rxe5 19.Bf4 Rxe1+ 20.Rxe1 Bb6 21.a3 Re8 22.Rxe8 Kxe8 $201 23.d4 
+Nd5 24.Bd2 Nce7 25.f3 Bc8  (25...Ng8 26.f4 Ngf6 27.f5 Bc8 28.Kh1 Bxf5 29.Ne1 c6 
+30.Nf3 Bc7 31.Nh4 Bd3 32.Nf3 Ng4 33.Ne1 Be2 34.h3 Nf2+ 35.Kg1 Ne4 36.Bc1 Ndxc3 37.Be3 
+Nd1 38.Bc1 Bg3 39.Nc2 Bf2+ 40.Kh2 Bg3+ 41.Kg1 Ndf2 42.Be3 Nd3 43.Kh1 Nf4 44.Kg1 
+Kf7 45.h4 Kf6 46.Kh1 Bf1 47.Bxf4 Bxf4 48.g4 Bg3 49.Ne3 Be2 50.h5 Kg5 51.Nf5 Bf3+ 
+52.Kg1 Bf2+ 53.Kf1 Kf4 54.Nxg7 Kxg4 55.Ne6 Kg3 56.Nc5 Nd2+ $201 ) 26.f4 Nf5 27.g4 
+Nd6 28.f5 Ne4 29.Bc1 Ndxc3 $201 30.Be3 c6 31.Kh1 Nd5 32.Bc1 Nf2+ 33.Kg1 Nxg4 34.Kh1 
+Bxf5 $201 35.Ne1 Bxd4 36.h3 Be4+ 37.Ng2 Nf2+ 38.Kh2 Be5+ 39.Kg1 Bg3 40.Bd2 Bd3 41.h4 
+Nf6 42.Be3 Nh3+ 43.Kh1 Ne4 44.Bb6 Nef2+ 45.Bxf2 Nxf2+ 46.Kg1 Nh3+ 47.Kh1 Be4 48.h5 
+Nf4 49.Kg1 Bxg2 50.a4 Bh3 51.axb5 axb5 $201 52.Kh1 Ke7 53.Kg1 Ke6 54.Kh1 Ke5 55.Kg1 
+Ke4 56.Kh1 Kf3 57.Kg1 Ne2+ 58.Kh1 Bg2+ $201 0-1
+
+[Event "-"]
+[Site "Nokia Navigator"]
+[Date "2010.05.11"]
+[White "Yura"]
+[Black "ChessMaster 4"]
+[Result "1-0"]
+[Opening "Siciliana: Rossolimo, 3...Cf6"]
+[ECO "B30"]
+[PlyCount "79"]
+
+1.e4 c5 2.Nf3 Nc6 3.Bb5 Nf6 4.Bxc6 dxc6 5.Nc3 $201 5...e6 6.O-O Be7 7.Ne5 Qc7 8.Nd3 
+Bd6 9.g3 c4 10.Ne1 O-O 11.Nf3 Bd7 12.Qe2 e5 13.Qxc4 Be6 14.Qe2 Bh3 15.Re1 Bg4 16.Kg2 
+Qd8 17.h3 Bxf3+ $201 18.Qxf3 Qd7 19.d3 Qe8 20.Bg5 Nd7 21.a3 Qe6 22.Qg4 Qxg4 23.hxg4 
+f6 24.Be3 Rfd8 25.Rh1 Bc5 26.Bxc5 Nxc5 27.Rh3 Ne6 28.Rah1 Ng5 29.R3h2 c5 $201 30.f4 
+!! exf4 31.gxf4 Ne6 32.Rxh7 !! Nxf4+ 33.Kf3 Ng6 34.Nd5 Ne5+ 35.Kg3 a5 $201 36.Ne7+ 
+!! Kf8 37.Nf5 g6 ?? $201 38.Rh8+ Kf7 39.R1h7+ Ke6 40.Re7+ $201 1-0
+
+[Event "-"]
+[Site "Nokia Navigaor"]
+[Date "2010.05.13"]
+[White "Yura"]
+[Black "ChessMaster 5"]
+[Result "1-0"]
+[Opening "Difesa Russa: 3.Cxe5 d6 4.Cf3"]
+[ECO "C42"]
+[PlyCount "97"]
+
+1.e4 e5 2.Nf3 Nf6 3.Nxe5 d6 4.Nf3 Nxe4 5.Bd3 Nc5 $201 6.Qe2+ Be7 7.O-O Nxd3 8.Qxd3 
+O-O 9.Nc3 c6 10.b3 d5 11.Bb2 Bd7 12.Qd4 Be6 $201 13.Nxd5 f6 14.Nxe7+ Qxe7 15.Rfe1 
+Nd7 16.a4 Ne5 17.Ba3 Nxf3+ 18.gxf3 Qd7 19.Qxd7 Bxd7 20.Bxf8 Kxf8 $201 21.Re3 Bf5 
+22.d3 Rd8 23.Rae1 Rd7 $201 24.Re8+  ( {sequenza originale - troppe mosse posizionali
+a lungo termine, tatticamente questionabile } 24.Kg2 c5 25.R1e2 Kf7 26.h3 g6 27.Kg3 
+h5 28.f4 b6 29.f3 a6 30.Re8 Rc7 31.Rb8 Rc6 32.Ree8 Rd6 33.Ra8 Be6 34.Reb8 a5 35.Ra6 
+h4+ 36.Kxh4 g5+ 37.fxg5 fxg5+ 38.Kxg5 Rd5+ 39.Kh4 Rd4+ 40.Kg3 Rd5 $201 41.Raxb6 
+?!  ( {migliore è} 41.Rbxb6 ) 41...Rg5+ $201 42.Kh2 ? Rh5 43.R8b7+ Kf6 44.Rc7 Rxh3+ 
+45.Kg2 Rh5 46.Rcc6 Rg5+ 47.Kf2 Kf7 48.Rxe6 Rh5 49.Rec6 Kg7 50.Rb7+ Kg8 51.Rc8+ $201 ) 24...Kf7 
+25.Ra8 b6 26.Ree8 c5 27.Rf8+ Ke6 28.Rae8+ Kd5 29.Rd8 a6 30.Rb8 Kc6 31.Rfc8+ Rc7 
+32.Rxc7+ Kxc7 $201 33.Rg8 !! g5 34.Rf8 Bd7 35.Rxf6 a5 36.Rf7 h6 37.Rh7 Kc6 38.Rxh6+ 
+Kc7 39.Rg6 Bf5 40.Rxg5 Bd7 $201 41.h4 !! Kd6 42.h5 Be6 43.h6 Ke7 44.h7 Bxb3 $201  {scacco
+matto in 6 mosse<br><br> } 45.cxb3 c4 46.h8=Q Ke6 47.Qh6+ Kf7 48.Rg7+ Kf8 49.Qh8+ 
+$201 1-0
+
+[Event "-"]
+[Site "Nokia Navigator"]
+[Date "2010.05.13"]
+[White "ChessMaster 3"]
+[Black "Yura"]
+[Result "0-1"]
+[Opening "Slava: Scambio, 6.Af4 e6"]
+[ECO "D13"]
+[PlyCount "128"]
+
+1.d4 Nf6 2.c4 c6 3.Bf4 d5 $201 4.cxd5 cxd5 5.Nc3 e6 6.Nf3 Nc6 $201 7.Rc1 Bd6 8.Bxd6 
+Qxd6 9.Nb5 Qb4+ 10.Nc3 Qxb2 11.Rc2 Qb4 12.Qb1 O-O 13.Qxb4 Nxb4 14.Rb2 a5 15.Ne5 
+Nd7 16.Nf3 Nc6 17.e3 b6 18.Bd3 Ba6 19.Bxa6 Rxa6 20.O-O Rc8 21.Nb5 Nb4 22.Nd6 Rc6 
+23.Nb5 Ra8 24.Rfb1 Rac8 25.Na7 Rc1+ 26.Ne1 Rxb1 27.Rxb1 Rc4 28.a3 Nc2 29.Nxc2 Rxc2 
+30.Nb5 Kf8 31.Nd6 Ke7 ! $201 32.Nb7 ?? Rc7 33.Nxa5 bxa5 34.f3 Rc3 35.Kf2 Rxa3 36.Rb7 
+a4 37.e4 Ra2+ 38.Kg3 dxe4 39.fxe4 a3 40.Kf3 Ra1 41.Rc7 a2 $201 42.Ra7 Rf1+ 43.Ke3 
+a1=Q 44.Rxa1 Rxa1 45.Kf4 Rf1+ 46.Kg3 Nf6 47.e5 Ne4+ 48.Kg4 f5+ 49.Kh3 g5 50.g3 g4+ 
+51.Kg2 Rf2+ 52.Kg1 h5 53.Kh1 Rf1+ 54.Kg2 Nd2 55.h3 gxh3+ 56.Kxh3 Ne4 57.Kg2 Rf2+ 
+58.Kh3 f4 59.gxf4 Rxf4 60.Kg2 h4 61.Kh2 Rg4 62.Kh3 Nf2+ 63.Kh2 h3 64.d5 Rg2+ $201 0-1
+
+[Event "-"]
+[Site "Nokia Navigator"]
+[Date "2010.05.17"]
+[White "Yura"]
+[Black "ChessMaster 5 (Intermediate)"]
+[Result "1-0"]
+[Opening "Spagnola: Variante dei Quattro Cavalli (Tarrasch)"]
+[ECO "C77"]
+[PlyCount "119"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6 5.Nc3 b5 6.Bb3 $201 6...b4 7.Nd5 Bc5 8.Nxf6+ 
+Qxf6 9.O-O Nd4 10.Nxd4 Bxd4 11.d3 O-O 12.Qd2 Bc5 13.Qg5 Qxg5 14.Bxg5 Bb7 15.Rfe1 
+d6 16.Be3 Bxe3 17.Rxe3 Kh8 18.Rf3 f6 19.a3 bxa3 20.Rxa3 c6 21.Ra5 g5 22.Re3 f5 23.exf5 
+Rxf5 24.Re1 Raf8 25.f3 d5 26.Rea1 Kg8 27.c4 dxc4 28.Bxc4+ Kh8 29.Bxa6 Bxa6 30.Rxa6 
+Rb8 31.R1a2 Rb3 32.Rxc6 Rxd3 $201 33.Rc1 Rd2 34.Re1 h5 35.Kf1 Kg7 36.Re2 Rxe2 37.Kxe2 
+g4 38.fxg4 hxg4 39.Ra7+ Kf6 40.Rb7 Rh5 41.Kf2 e4 42.b4 Rxh2 43.Kg3 Rh8 44.Kxg4 e3 
+45.Kf3 Re8 46.Ke2 Kf5 47.b5 Ke4 48.b6 Re6 49.Rb8 Rg6 $201  ( {reduce il svantaggio
+a minimo} 49...Kd5 ) 50.b7 Rxg2+ 51.Kf1 e2+ 52.Kxg2 e1=N+ $201 53.Kf1 Nd3 54.Re8+ 
+Kf5 55.b8=Q Kg4 56.Qd6 Nf4 57.Qf6 Kh3 58.Rg8 Nh5 59.Qf3+ Kh4 60.Qg4+ $201 1-0
+
+[Event "-"]
+[Site "-"]
+[Date "2010.05.20"]
+[White "Chessmaster"]
+[Black "Yura"]
+[Result "0-1"]
+[Opening "Est Indiana: Averbakh, 6...h6"]
+[ECO "E73"]
+[PlyCount "92"]
+
+1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 5.Be2 O-O 6.Bg5 h6 7.Bf4 $201 7...c5 !! 8.dxc5 
+dxc5 9.Qxd8 Rxd8 10.Kf1 Bg4 11.f3 Be6 !! 12.e5 ? Nfd7 13.Rd1 Nc6 !! 14.Ne4 Ndxe5 
+? 15.Rxd8+ Rxd8 16.Nxc5 Bxc4 17.Nxb7 Rd7 18.Bxc4 Nxc4 19.b3 Nd2+ 20.Bxd2 Rxd2 21.a3 
+Bd4 22.g3 Rd3 23.b4 Rxa3 24.b5 Ra1+ 25.Kg2 Ne5 26.f4 Nc4 27.Ne2 Ra2 28.Re1 ? Bc3 
+29.Kf2 Bxe1+ 30.Kxe1 Rb2 31.h3 Rxb5 32.Nd8 $201 32...a5 33.Nc6 Kf8 34.Ned4 Rh5 35.h4 
+Rd5 36.g4 a4 37.Kf2 a3 38.Kf3 a2 39.Nc2 Nd2+ 40.Ke3 Nb3 41.Kf3 Rc5 $201  (41...Rd3+ 
+!! 42.Ke2  (42.Ke4 Nc5+ 43.Ke5 f6+ ) 42...Rd2+ ) 42.Nxe7 ?? Rxc2 43.Nf5 a1=Q $201 44.Nxh6 
+Qd4 45.f5 Rf2+ 46.Kg3 Qe3+ $201 0-1
+
+[Event "-"]
+[Site "-"]
+[Date "2010.05.20"]
+[White "Yura"]
+[Black "Chessmaster"]
+[Result "1-0"]
+[Opening "Giuoco Pianissimo: 4.d3"]
+[ECO "C50"]
+[PlyCount "91"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.d3 $201 4...Bb4+ 5.Bd2 Bxd2+ 6.Nbxd2 Nf6 7.Ng5 O-O 
+$201 8.Bxf7+ ?! Rxf7 9.Nxf7 Kxf7 10.Qf3 Nd4 11.Qd1 Kg8 12.O-O d6 13.c3 Bg4 ?? $201 14.f3 
+Nxf3+ 15.Nxf3 c6 16.Qd2 Qb6+ 17.Qf2 Qxf2+ 18.Rxf2 Nd7 19.h3 !! Be6 20.Ng5 !! Nc5 
+21.Nxe6 Nxe6 $201 22.Raf1 Nc5 23.Rf3 d5 24.exd5 cxd5 25.Rf7 Nxd3 26.Rxb7 e4 27.Rff7 
+e3 28.Rxg7+ Kf8 29.Rxh7 Kg8 30.Rhe7 Nc5 31.Rxa7 !! Rxa7 32.Rxa7 $201 32...e2 33.Kf2 
+Nd3+ 34.Kxe2 Nxb2 35.a4 Nc4 36.a5 Ne5 37.Rc7 Kf8 38.a6 Ke8 39.a7 Kd8 $201  {scacco
+matto in 6 mosse<br> } 40.Rc5 Ke7 $201 41.a8=Q Kf6 42.Rxd5 Kf5 43.Qf8+ Kg6 44.Rd6+ 
+Kg5 45.Qf6+ Kh5 46.Qh6+ $201 1-0
+
+[Event "-"]
+[Site "Nokia Navigator"]
+[Date "2010.05.24"]
+[White "Yura"]
+[Black "ChessMaster 5"]
+[Result "1-0"]
+[Opening "Giuoco Piano: 4.O-O Cf6 5.Cc3"]
+[ECO "C50"]
+[PlyCount "67"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.Nc3 Nf6 5.O-O O-O 6.d3 d6 $201 7.Bg5 Bd7 8.Nd5 Re8 
+$201 9.Nxf6+ gxf6 10.Bh6 a5 11.Nh4 !! Nd4 12.Nf5 Nxf5 13.Qg4+ Kh8 14.exf5 Rg8 $201 15.Qh3 
+Qe7 16.Kh1 b5 17.Bb3 c6 18.a3 a4 19.Ba2 Ra7 20.Rae1 Raa8 21.Re4 d5 22.Rh4 !! $201  {riguadagno
+vantaggio di 3 punti<br> } 22...d4 $201  {scacco matto in 9 mosse<br><br> } 23.Re1 
+ (23.Bf8 Rgxf8 24.Rxh7+ Kg8 25.Qh6 Bxf5 26.Qg7+ ) 23...Ra7 24.Ree4 Raa8 25.f4 Rae8 
+26.Re1 e4 27.Rxe4 Qd6 $201  {scacco matto in 6 mosse<br> } 28.Bxf7 Rxe4 29.dxe4 
+Rd8 30.Qg3 Qf8 31.Bxf8 Rxf8 32.Rg4 Bxf5 33.Rg8+ Rxg8 $201 34.Qxg8+ 1-0
+
+[Event "Sacrificio di due torri"]
+[Site "Nokia Navigator"]
+[Date "2010.05.21"]
+[White "ChessMaster Apprentice 5"]
+[Black "Yura"]
+[Result "0-1"]
+[Opening "Francese: Winawer, Variante di Spinta, 1.e4 e6 2.d4 d5 3.Cc3 Ab4 4.e5"]
+[ECO "C16"]
+[PlyCount "62"]
+
+1.e4 e6 2.d4 d5 3.Nc3 Bb4 4.e5 Nd7 $201 5.Bb5 c6 6.Bd3 Ne7 7.Nf3 O-O 8.Ng5 h6 $201 9.Bh7+ 
+?? Kh8 10.Nxe6 fxe6 11.Bd3 Nf5 12.Bxf5 Rxf5 $201 13.a3 Bxc3+ 14.bxc3 Qf8 15.Be3 
+b6 16.O-O Ba6 17.Re1 Bc4 18.a4 a5 19.Rb1 Qf7  (19...Qa3 ) 20.Rb2 Rf8 $201 21.Rb1 
+Qg6 ! 22.Rb2 h5 23.Rb1 h4 !! 24.Rb2 h3 !! $201 25.g3 Rf3 26.Rb1 Qg4  (26...Qe4 ) 27.Bd2 
+Rxg3+ ?! $201  {si perde tutto il vantaggio, rischiando pareggio} 28.fxg3 Rf3 $201 29.Rb2 
+??  ( {porta a pareggio} 29.Kh1 ) 29...Rxg3+ !!  {scacco matto in 5 mosse } 30.hxg3 
+Qxg3+ 31.Kh1 Qg2+ $201 0-1
+
+[Event "-"]
+[Site "Nokia Navigator"]
+[Date "2010.05.31"]
+[White "Yura"]
+[Black "ChessMaster Intermediate"]
+[Result "1/2"]
+[Opening "Siciliana: Sozin-Najdorf"]
+[ECO "B86"]
+[PlyCount "321"]
+
+1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6 6.Bc4 e6 7.O-O Be7 $201 8.Qd3 b5 
+9.Bb3 O-O 10.Be3 b4 11.Nce2 Bb7 12.Ng3 Ng4 13.Bd2 Ne5 14.Qe2 Nbc6 15.Nxc6 Nxc6 16.a3 
+Nd4 17.Qd1 Nxb3 18.cxb3 bxa3 19.bxa3 d5 $201 20.exd5 ? Qxd5 21.f3 !! Qd4+ 22.Kh1 
+!! Rfd8 23.Ba5 Qxd1 24.Rfxd1 Rxd1+ 25.Rxd1 Bxa3 $201 26.b4 !! Rc8 27.Ne4 Bd5 28.Nd6 
+Rc2 29.h3 Bc1 30.Ne4 Be3 31.Re1 Bd4 32.Rd1 e5 33.Nc5 Bc4 34.Rb1 Ba2 35.Rd1 Bxc5 
+36.bxc5 f5 $201 37.Bb6 Kf7 38.Rd6 Be6 39.Rd1 e4 40.fxe4 fxe4 41.Kg1 e3 42.Re1 e2 
+43.Kf2 Bc4 44.c6 Ke6 45.c7 Kd7 46.Ke3 Rb2 47.Ba5 Rc2 48.Kd4 Be6 49.Kd3 Bf5+ 50.Ke3 
+Rc5 51.Bb6 Rc6 52.Ba5 Re6+ 53.Kd2 Re5 54.Bb6 Rb5 55.Bd4 !! Rd5 56.Ke3 Kxc7 57.Rxe2 
+Rd7 58.Ra2 Kb7 59.Kf4 Be6 60.Ra4 Rf7+ 61.Ke5 Bd7 62.Ra3 a5 63.Bc3 a4 64.Kd6 Kb6 
+65.Be5 Kb5 66.h4 Bc6 67.g3 Rd7+ 68.Ke6 Rb7 69.Kf5 Kc4 70.g4 Bd7+ 71.Kf4 g6 72.h5 
+Rb3 73.Ra1 Rb4 74.Kg5 gxh5 75.gxh5 Be6 $201 76.h6 Kd5 77.Bg7 Rg4+ 78.Kf6 Rf4+ 79.Ke7 
+Bg4 80.Kd8 Be2 81.Kc7 Rb4 82.Kd8 Bd3 83.Kc7 Bb1 84.Kd8 Bd3 85.Kc7 Rc4+ 86.Kd8 Re4 
+87.Kc7 Bc2 88.Kd8 Re2 89.Kc7 Bb3 90.Kb6 Rg2 91.Ka5 Re2 92.Kb4 Rc2 93.Ka5 Rd2 94.Kb5 
+Rf2 95.Kb4 Rg2 96.Kb5 Rd2 97.Kb4 Re2 98.Kb5 Rg2 99.Kb4 Bc2 100.Kb5 Kd6 101.Kb4 Kd5 
+102.Kb5 Kd6 103.Kb4 Rf2 104.Kb5 Bb3 105.Kb4 Rc2 106.Kb5 Rc5+ 107.Kb4 Rc4+ 108.Kb5 
+Rc2 109.Kb4 Kc6 $201 110.Rxa4 Bxa4 $201 111.Kxa4 Kd5 112.Kb4 Ke4 113.Kb3 Rd2 114.Kc3 
+Re2 115.Kc4 Rf2 116.Kc5 Rg2 117.Kc6 Rg6+ 118.Kc5 Rg5+ 119.Kd6 Rg2 120.Ke6 Rf2 121.Ke7 
+Kd5 122.Ke8 Kd6 123.Kd8 Re2 124.Kc8 Kd5 125.Kc7 Rf2 126.Kb6 Rg2 127.Kb5 Re2 128.Kb4 
+Rc2 129.Kb3 Rd2 130.Kb4 Re2 131.Kb5 Rf2 132.Kb6 Rd2 133.Kc7 Re2 134.Kd7 Rg2 135.Ke7 
+Rf2 136.Kd7 Rf7+ 137.Kc8 Kc6 138.Kd8 Rd7+ 139.Ke8 Ra7 140.Kf8 Ra8+ 141.Kf7 Kd5 142.Kf6 
+Ra2 143.Kf5 Rf2+ 144.Kg4 Ke4 145.Kg3 Re2 146.Kg4 Rg2+ 147.Kh3 Kf3 148.Kh4 Ke4 149.Kh3 
+Rf2 150.Kg3 Rd2 151.Kg4 Re2 152.Kg3 Rc2 153.Kg4 Rd2 154.Kg3 Ra2 155.Kg4 Rc2 156.Kg3 
+Rd2 157.Kg4 Rh2 158.Kg3 Ra2 159.Kg4 Kd5 160.Kg3 Rc2 161.Kg4 $201 1/2
+
+[Event "-"]
+[Site "Nokia Navigator"]
+[Date "2010.06.08"]
+[White "Yura"]
+[Black "ChessMaster 7"]
+[Result "1-0"]
+[Opening "Giuoco Piano: 4.O-O"]
+[ECO "C50"]
+[PlyCount "45"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.O-O $201 4...Qf6 5.c3 Na5 6.Qe2 Nxc4 7.Qxc4 d6 8.d4 
+!! exd4 9.cxd4 Bb6 $201 10.Nc3 c6 11.Bd2 Bd7 12.Rae1 Kf8 $201 13.e5 !! dxe5 14.Nxe5 
+Be6 15.d5 !! cxd5 16.Nxd5 Qd8 $201 17.Qb4+ ? Ne7 18.Nxb6 ! Qxb6 ?? $201 19.Nd7+ 
+!! Bxd7 20.Qxe7+ Kg8 21.Qxd7 Qxb2 ?? $201 22.Re8+ Rxe8 23.Qxe8+ $201 1-0
+
+[Event "-"]
+[Site "-"]
+[Date "2010.05.25"]
+[White "ChessMaster 5"]
+[Black "Yura"]
+[Result "0-1"]
+[Opening "Caro-Kann: Spinta, 4.Cc3"]
+[ECO "B12"]
+[PlyCount "110"]
+
+1.e4 c6 2.d4 d5 3.e5 Bf5 4.Nc3 $201 4...Nd7 5.Be3 f6 6.g4 Bg6 7.e6 Nb6 8.Bg2 Qc8 
+9.Nf3 Qxe6 $201 10.O-O O-O-O 11.Nd2 h5 12.gxh5 Rxh5 13.Bf4 Nh6 14.b4 Ng4 15.h3 Nh6 
+16.Nf3 Qf5 17.Bxh6 Rxh6 $201 18.Rc1 e6 19.b5 Kc7 20.bxc6 Kxc6 21.Re1 Nc4 22.Rb1 
+Qxc2 $201 23.Rxe6+ Bd6 24.Ne5+ fxe5 25.Bxd5+ Kd7 26.Rxb7+ Bc7 27.Rxc7+ Kxc7 28.Rc6+ 
+Kd7 29.Qxc2 Bxc2 30.Rxc4 exd4 31.Rxd4 Ke8 $201 32.h4 Rhd6 33.Rd2 Bg6 34.Re2+ Kf8 
+35.Be6 Bf7 36.Bf5 g6 37.Bc2 Rd2 38.a4 Rxe2 39.Nxe2 Rd2 40.Bxg6 Rxe2 $201 41.Bd3 
+Rd2 42.Bf5 a5 43.f4 Be8 44.Kf1 Bxa4 45.Ke1 Rd4 46.Ke2 Rxf4 47.Bd3 Rxh4 48.Kf3 $201 48...Bb3 
+49.Kg3 Rd4 50.Bf5 a4 51.Kf3 a3 52.Ke3 Rd1 53.Ke4 a2 54.Be6 Bxe6 55.Ke5 Kf7 $201 0-1
+
+[Event "-"]
+[Site "-"]
+[Date "2010.07.19"]
+[White "ChessMaster 7"]
+[Black "Yura"]
+[Result "0-1"]
+[Opening "Est Indiana: Attacco dei Quattro Pedoni"]
+[ECO "E76"]
+[PlyCount "134"]
+
+1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 5.f4 $201 5...Bg4 6.Be2 Bxe2 7.Ngxe2 O-O 8.Qb3 
+b6 9.O-O c5 10.dxc5 dxc5 11.Rd1 Nfd7 12.Be3 Qc7 13.Nd5 Qd8 14.f5 e6 15.fxe6 fxe6 
+16.Ndf4 Qe7 17.a4 Nc6 18.Qb5 Nce5 19.Rf1 Nf6 20.Nc3 Rad8 21.Rad1 Bh6 22.Rxd8 Rxd8 
+23.Rd1 Rxd1+ 24.Nxd1 Nxe4 25.Ne2 Kg7 26.Bxh6+ Kxh6 27.Qb3 Kg7 28.Qc2 Nf6 29.Qc3 
+Nc6 30.Ne3 Qd6 31.Ng3 Nd4 32.a5 e5 33.axb6 axb6 34.b3 h5 35.Qb2 e4 36.Qa3 Kh6 37.Ngf1 
+g5 38.Qb2 Qe6 39.Nd2 b5 40.cxb5 Nxb5 41.b4 cxb4 42.Qxb4 Nd6 43.Qc5 Kg6 44.Qc6 Qe5 
+45.Qc1 Nf5 46.Nec4 Qf4 47.Qb2 e3 48.Ne5+ Kh6 49.Ndf3 g4 50.Nf7+ Kg7 51.N3e5 Nh6 
+52.Nd3 Qc4 53.Nfe5 Qe4 54.Nc5 Qd5 55.Ned3 Nf5 56.Qc2 Ne4 57.Na6 Qd4 58.Qc7+ Kg6 
+59.Nf4+ Kh6 60.Qc6+ Qf6 61.Qa4 Nc3 62.Qc4 Nd4 63.Qc5 Qxf4 64.Qb6+ Kg5 65.Qc5+ Nf5 
+66.Qxc3 Qf2+ 67.Kh1 Qf1+ $201 0-1
+
+[Event "-"]
+[Site "-"]
+[Date "2010.06.02"]
+[White "Yura"]
+[Black "ChessMaster 7"]
+[Result "1-0"]
+[Opening "Gambetto Donna Rifiutato: Alatortsev, Scambio"]
+[ECO "D31"]
+[PlyCount "71"]
+
+1.d4 d5 2.c4 e6 3.cxd5 exd5 4.Nc3 Be7 5.Nf3 $201 5...Kf8 6.g3 Nc6 7.Bg2 Be6 8.O-O 
+Bf6 9.Bf4 a6 10.Qd3 Nb4 11.Qd2 Nc6 12.Rfe1 h5 13.e4 dxe4 14.Rxe4 Bf5 15.Re2 Bxd4 
+16.Rae1 Bg4 17.h3 Bxf3 18.Bxf3 Bxc3 19.Qxc3 Qf6 $201 20.Qc5+  (20.Bxc6 Qxc6 21.Qb4+ 
+Ne7 22.Rxe7 ) 20...Nce7 21.Qxc7 Ng6 22.Bd6+ N8e7 23.Bxb7 Re8 24.Bc6 Nf4 25.gxf4 
+Qg6+ 26.Kf1 Qf5 27.Re3 Rc8 28.Qxe7+ Kg8 29.Be4 Qb5+ 30.R1e2 Rc1+ 31.Kg2 Rc8 32.Rc2 
+Re8 33.Bf5 Rxe7 34.Rc8+ Re8 35.Rexe8+ Qxe8 36.Rxe8+ $201 1-0
+
+[Event "-"]
+[Site "-"]
+[Date "2010.06.02"]
+[White "ChessMaster 7"]
+[Black "Yura"]
+[Result "*"]
+[Opening "Est Indiana: Averbakh, 6...h6"]
+[ECO "E73"]
+[PlyCount "62"]
+
+1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 5.Be2 O-O 6.Bg5 h6 $201 7.Bxf6 Bxf6 8.Kf1 b6 
+9.Rc1 c5 10.dxc5 bxc5 11.Qd5 Qc7 12.Qxa8 Nc6 13.Nd5 Qd7 14.Nxf6+ exf6 15.Bg4 Qc7 
+16.e5 $201 16...Bxg4 17.exd6 Qd7 18.Qxf8+ Kxf8 19.h3 Be6 20.Nf3 Qxd6 21.b3 Nb4 22.Ra1 
+Qd3+ 23.Kg1 Qe2 24.Re1 Qxa2 25.Re3 Nc2 26.Rd3 Bf5 27.Rd8+ $201 27...Kg7 28.Rb8 Nd4 
+29.Nxd4 cxd4 30.c5 d3 31.h4 d2  (31...Qa1+ 32.Kh2 Qe5+ $201 ) *
+
+[Event "-"]
+[Site "-"]
+[Date "2010.05.26"]
+[White "Yura"]
+[Black "ChessMaster 5"]
+[Result "1-0"]
+[Opening "Apertura Bird: Gambetto From, Lasker, 5.g3"]
+[ECO "A02"]
+[PlyCount "121"]
+
+1.f4 e5 2.fxe5 d6 3.exd6 Bxd6 4.Nf3 g5 5.g3 $201 5...Be6 6.Bg2 g4 7.Nd4 Bxg3+ 8.hxg3 
+Qxd4 $201 9.e3  (9.Bxb7 ) 9...Qe5 10.Qe2 Qxg3+ 11.Qf2 Qxf2+ 12.Kxf2 Nc6 13.Bxc6+ 
+bxc6 $201 14.b3 O-O-O 15.Bb2 f6 16.d3 Kb8 17.Nd2 Bd5 18.e4 Be6 19.Kg3 h5 20.a4 h4+ 
+? $201 21.Rxh4 Rxh4 22.Kxh4 c5 23.Nf1 f5 24.exf5 Bxf5 25.Ne3 Be6 26.Nxg4 Ne7 $201 27.Ne5 
+Rh8+ 28.Kg3 Rh3+ 29.Kf4 Nd5+ 30.Kg5 Rg3+ 31.Kh6 Rh3+ 32.Kg7 Ne7 33.Re1 Nf5+ 34.Kf6 
+Rh6+ 35.Ng6 Bd7 36.Kg5 Rh2 37.Rc1 Rg2+ 38.Kf6 Nd6 39.Ne5 Ne8+ ?? $201 40.Ke7 !! Rg7+ 
+41.Nf7 Nf6 ?? 42.Bxf6 Rg6 43.Ne5 Be8 44.Nxg6 Bxg6 $201 45.Be5 Kb7 46.Rg1 Bf5 47.Rg5 
+Bh7 48.Kd7 c6 49.a5 a6 50.Bd6 c4 51.bxc4 c5 52.Bxc5 Kb8 $201 53.Rg7 Bf5+ 54.Kd8 
+Ka8 55.Bb6 Kb8 56.c5 Ka8 57.c6 Kb8 58.c7+ Ka8 $201 59.Rd7 !! Bxd7 60.Kxd7 Kb7 61.c8=Q+ 
+$201 1-0
+
+[Event "-"]
+[Site "Nokia Navigator"]
+[Date "2010.05.26"]
+[White "Yura"]
+[Black "ChessMaster Intermedio"]
+[Result "1-0"]
+[Opening "Giuoco Pianissimo: 4.d3 Cf6 5.O-O"]
+[ECO "C50"]
+[PlyCount "157"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.O-O Nf6 5.d3 O-O $201 6.Bg5 d6 7.Nc3 h6 8.Bh4 Bd7 
+9.Nd5 g5 10.Nxf6+ Qxf6 $201 11.Bg3 Na5 12.Nd2 Nxc4 13.Nxc4 Be6 14.b3 b5 15.Nd2 a5 
+16.a4 b4 17.Rc1 c6 18.Nf3 Bg4 19.h3 Bxf3 20.Qxf3 Qxf3 21.gxf3 Rab8 $201 22.h4 f6 
+23.Kg2 Kg7 24.Rh1 Rb7 25.Rh2 Rg8 26.Rch1 Kf7 27.hxg5 hxg5 $201 28.Rh6 Rg6 29.Rh7+ 
+Rg7 30.Rxg7+ Kxg7 $201 31.Kh3 Kf7 32.Kg4 Ke6 33.Rh6 Rc7 34.Kh5 Rd7 35.Kg6 Bd4 36.Rh8 
+d5 $201 37.Ra8 dxe4 38.fxe4 Bc5 39.Rxa5 Bd6 40.Ra6 c5 41.Ra8 g4 $201 42.Rg8 Ra7 
+43.Kh6 Rf7 44.Kh5 Rh7+ 45.Kxg4 Kf7 $201 46.Ra8 Rg7+ 47.Kf3 Ke6 48.a5 f5 49.exf5+ 
+Kxf5 $201 50.a6 Ke6 51.Ke4 Rg4+ 52.Ke3 Rg7 53.a7 Kd5 54.Kd2 Rf7 55.c3 bxc3+ 56.Kxc3 
+Rg7 $201 57.Bh4 Rh7 58.Bd8 e4 59.dxe4+ Kxe4 $201 60.Bb6 Rh3+ 61.Kc4 Be5 62.Bxc5 
+ (62.b4 Rc3+ 63.Kb5 cxb4 64.Re8 Ra3 65.Ba5 Kd4 66.a8=Q Rxa5+ 67.Kxa5 Bc7+ 68.Ka4 
+ (68.Kb5 Bh2 69.Qe4+ Kc3 70.Rd8 b3 71.Qd3+ Kb2 72.Ka4 Ka1 73.Qd1+ Ka2 74.Rd2+ b2 
+75.Qb3+ Kb1 76.Rd1+ $201 )  (68.Kxb4 Bd6+ $201 69.Kb3 Bh2 70.Qe4+ Kc5 71.Rd8 Bc7 
+72.Qc4+ Kb6 73.Rd5 Kb7 74.Qg4 Kc6 75.Qe6+ Kb7 76.Rb5+ Ka7 77.Qc6 Bb6 78.Qxb6+ Ka8 
+79.Qb7+ $201 ) 68...Bd6 69.Qc6 Bh2 70.Re4+ Kd3 71.Qc4+ Kd2 72.Re2+ Kd1 73.Qc2+ $201  {la
+finale più breve} )  (62.Re8 Rc3+ 63.Kb5 Rxb3+ $201 64.Kc6 Ra3 65.a8=Q Rxa8 66.Rxa8 
+c4 $201 67.Ba5 c3 68.Rc8 c2 69.Bd2 Bc3 70.Bh6 Bg7 71.Bc1 Be5 72.Kd7 Kd3 73.f4 Bf6 
+74.f5 Be5 75.Ke6 Bc3 76.f6 Bd4 77.f7 Bg7 78.f8=Q Bxf8 $201 79.Rxf8 Ke4 80.Rc8 Kd4 
+81.Rxc2 Kd3 82.Rd2+ Kc4 83.Kd6 Kb4 84.Rc2 Kb3 85.Rc5 Ka2 86.Rc4 Kb3 87.Kc5 Ka2 88.Rb4 
+Ka1 89.Kc4 Ka2 90.Kc3 Ka1 91.Kc2 Ka2 92.Ra4+ $201 ) 62...Rc3+ 63.Kb4 Rxc5 64.Kxc5 
+Bd4+ 65.Kc4 Bxa7 66.Rxa7 Ke5 $201 67.b4 Ke4 68.b5 Kf3 69.Ra2 Kf4 70.b6 Ke5 71.b7 
+Ke4 72.b8=Q Kf5 73.Qd6 Ke4 74.Re2+ Kf3 75.Qd3+ Kg4 76.Re4+ Kf5 77.Qf3+ Kg6 78.Rg4+ 
+Kh7 79.Qh3+ $201 1-0
+
+[Event "-"]
+[Site "-"]
+[Date "2010.07.19"]
+[White "ChessMaster 5"]
+[Black "Yura"]
+[Result "0-1"]
+[Opening "Caro-Kann: Panov-Botvinnik, 5.Cc3"]
+[ECO "B13"]
+[PlyCount "112"]
+
+1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4 Nf6 5.Nc3 $201 5...Bf5 6.Qa4+ Nbd7 7.Nxd5 Nxd5 
+8.cxd5 g6 9.Be3 Bg7 10.Bc4 O-O 11.Nf3 Nb6 12.Qb5 Nxc4 13.Qxc4 Rc8 14.Qb3 b6 15.O-O 
+Qd6 16.Rae1 Rfd8 17.Ne5 Qxd5 18.Qxd5 Rxd5 $201 19.Re2 Bxe5 20.dxe5 Bd3 21.Rd1 Rcd8 
+22.Red2 Bc4 23.Rxd5 Bxd5 $201 24.f4 e6 25.Kf2 Rc8 26.a4 Rc4 27.b3 Rc3 28.Bd2 ? Rxb3 
+$201 29.Rc1 Kg7 30.Rc7 a6 31.Rd7 Ra3 32.a5 bxa5 !! $201 33.Rc7 Ra2 34.Ke2 Bb3  (34...Bxg2 
+) 35.Kd3 a4 36.Ke3 a3 37.Kd3 Bd5 38.g4 Ra1 39.Ra7 a2 40.Rxa6 Rd1 41.h4 a1=Q 42.Rxa1 
+Rxa1 $201 43.Kd4 Rh1 44.h5 gxh5 45.g5 h4 46.f5 h3 47.f6+ Kg6 48.Be3 Rf1 49.Bd2 h2 
+50.Kc3 h1=Q $201 51.Be3 Rd1 52.Bf4 Qf3+ 53.Be3 Qxe3+ $201 54.Kb4 Rc1 55.Kb5 Qb3+ 
+56.Ka6 Ra1+ $201 0-1
+
+[Event "-"]
+[Site "Nokia Navigator"]
+[Date "2010.06.08"]
+[White "Yura"]
+[Black "Chessmaster"]
+[Result "1-0"]
+[Opening "Caro-Kann: 2.d4"]
+[ECO "B12"]
+[PlyCount "75"]
+
+1.e4 c6 2.d4 e6 $201 3.e5 Na6 4.f4 d6 5.Nf3 f6 6.c4 Be7 7.Nc3 Nb4 8.a3 Na6 9.Be2 
+d5 10.O-O Qa5 11.b4 Qc7 12.c5 fxe5 13.fxe5 Bd7 14.Ng5 O-O-O 15.Nf7 Nh6 16.Nxh8 Rxh8 
+17.Bxh6 Bf8 18.Bg5 h6 19.Be3 Be7 20.Bh5 Qd8 21.Rf7 Bg5 22.Qf3 g6 23.Bxg6 Rg8 24.Bxg5 
+Qxg5 25.Rf8+ Rxf8 26.Qxf8+ Kc7 27.Qd6+ Kd8 28.Qf8+ Kc7 29.Qf3 Qxg6 30.Ne2 Be8 31.Nf4 
+Qg7 32.Nxe6+ Kc8 33.Nxg7 Bd7 34.Qf8+ Kc7 35.Qd6+ Kc8 36.Rf1 Nb8 37.Rf8+ Be8 38.Rxe8+ 
+$201 1-0
+
+[Event "-"]
+[Site "Nokia Navigator"]
+[Date "2010.07.08"]
+[White "Chessmaster"]
+[Black "Yura"]
+[Result "*"]
+[Opening "Partita di Donna: Difesa Lundin (Kevitz-Mikenas-Bogoljubow-Miles)"]
+[ECO "A40"]
+[PlyCount "66"]
+
+1.d4 Nc6 2.c3 e5 3.dxe5 Nxe5 4.Bf4 f6 5.Nh3 Ne7 6.f3 Nd5 7.Qxd5 d6 8.Bg3 g5 9.Nd2 
+c6 10.Qd4 c5 11.Qd3 Nxd3+ 12.exd3 Be6 13.Ne4 Be7 14.d4 Qa5 15.Bd3 h6 16.dxc5 dxc5 
+17.Bd6 Rd8 !! 18.f4 g4 19.Nhf2 b6 20.O-O f5 21.Ng3 Rxd6 22.Nxf5 Rd7 23.Rad1 h5 24.b3 
+Bf6 25.Ne4 Bxc3 26.Ng7+ Rxg7 27.Rc1 Bf5 28.Nxc3 Bxd3 29.Rfe1+ Kd8 30.Re3 c4 31.Nb1 
+Qxa2 32.Nc3 Qxb3 33.Nd5 Rd7 $201 *
+
+[Event "-"]
+[Site "-"]
+[Date "2010.05.26"]
+[White "ChessMaster 5"]
+[Black "Yura"]
+[Result "0-1"]
+[Opening "Pirc: Classica, 5.Ae2"]
+[ECO "B08"]
+[PlyCount "98"]
+
+1.e4 d6 2.d4 Nf6 3.Nc3 g6 4.Nf3 Bg7 5.Be2 $201 5...h6 6.O-O O-O 7.Be3 b6 8.b4 a5 
+9.b5 Bd7 10.Bd3 Qe8 11.a4 Be6 $201 12.Ra3 Nbd7 13.Ra1 Rc8 14.Ra3 c6 15.bxc6 Rxc6 
+$201 16.Bf4 Qc8 17.Ne2 Bc4 18.Bxc4 Rxc4 $201 19.Rb3 ? Rxc2 20.Ne1 Rc4 21.Re3 Qc6 
+22.Nd3 Rxa4 ?? $201 23.f3 Rc8 24.Qb3 Rc4 25.Ra1 Nh5 26.d5 Qc7 27.Ra2 ? Nxf4 !! $201 28.Nexf4 
+?? Bd4 29.Rae2 Bxe3+ 30.Rxe3 Rc3 $201 31.Qb5 Ra8 32.Re2 a4 33.Rb2 a3  (33...Ra5 
+$201 ) 34.Rb3 ?? Rxb3 !! 35.Qxb3 a2 36.Qd1 ?? a1=Q 37.Qxa1 Rxa1+ $201 38.Kf2 Qc2+ 
+39.Ke3 b5 40.Kd4 Qc4+ 41.Ke3 b4 42.Kd2 b3 43.Ke3 Qc3 44.Ne2 Re1 !! 45.f4 b2 46.Kf2 
+Rxe2+ 47.Kxe2 b1=Q 48.Kf2 Qcxd3 49.f5 Qbf1+ $201 0-1
+
+[Event "-"]
+[Site "-"]
+[Date "2010.06.02"]
+[White "Yura"]
+[Black "ChessMaster 7"]
+[Result "1-0"]
+[Opening "Nimzo-Indiana: Sämisch, 5...O-O"]
+[ECO "E27"]
+[PlyCount "101"]
+
+1.d4 Nf6 2.c4 e6 3.Nc3 Bb4 4.a3 Bxc3+ 5.bxc3 O-O 6.Nf3 d5 $201 7.cxd5 exd5 8.g3 
+Bg4 9.Bg2 Bxf3 10.Bxf3 Qc8 11.O-O Nc6 12.Bf4 a5 13.Qd2 Ne4 14.Bxe4 dxe4 $201 15.Kg2 
+ (15.d5 Rd8 16.c4 Ne7 17.Rfd1 Ng6 18.Be3 Ne5 19.Qc3 Ng4 20.Rd4 Nxe3 21.Qxe3 f5 22.Rad1 
+Re8 23.d6 cxd6 24.Qc3 b5 25.Rxd6 Qxc4 26.Qxc4+ bxc4 27.Rc6 Rac8 28.Rxc8 Rxc8 29.Kf1 
+c3 30.Ke1 c2 31.Rc1 e3 32.fxe3 Rc6 33.Kd2 Rh6 34.h4  ( {contrattacco} 34.Rxc2 Rxh2 
+35.Rc5 Rf2 36.Rxa5 Rg2 37.Rxf5 Rxg3 38.a4 g6 39.Rb5 h6 40.a5 Rg2 41.a6 Rf2 42.a7 
+Rf8 43.Rb8 Kf7 44.a8=Q Rxb8 45.Qxb8 Ke6 46.e4 Kf7 47.Qd6 h5 48.e5 Kg7 49.e6 g5 50.e7 
+Kf7 51.Qd8 Kg7 52.Qf8+ Kh7 53.e8=Q h4 54.Qh5+ ) 34...Rg6 35.Rg1 Rc6 36.Rc1 Rg6 37.Rxc2 
+Rxg3 38.Rc4 Rg4 39.Rxg4 fxg4 ) 15...Qd7 16.h3 Rad8 17.g4 Qe7 18.Qc2 b6 19.Rfd1 Rd5 
+20.a4 Rfd8 21.Rab1 R5d7 22.Rb5 Rd5 23.Rdb1 Rxb5 24.Rxb5 Rd7 25.Be5 Na7 26.Rb2 f6 
+27.Bg3 Nc6 28.Qb3+ Qf7 29.Qxf7+ Kxf7 30.Rb5 Ne7 31.Rh5 Kg6 32.Kf1 c6 33.Ke1 Rd5 
+34.Rxd5 Nxd5 35.Kd2 Kg5 36.c4 !! Nf4 37.Bxf4+ !! Kxf4 $201 38.Kc3 e3 39.fxe3+ Kxe3 
+?? 40.d5 !! cxd5 41.cxd5 Kxe2 42.d6 b5 43.axb5 f5 44.d7 f4 45.d8=Q g6 46.Qd3+ Kf2 
+47.b6 h5 48.b7 hxg4 49.b8=Q f3 50.Qh2+ Ke1 $201 51.Qb1+ 1-0
+
+[Event "In svantaggio di qualità, poi inmuraglio torre nemica"]
+[Site "Nokia Navigator"]
+[Date "2010.08.07"]
+[White "Yura"]
+[Black "Chessmaster"]
+[Result "1-0"]
+[Opening "Siciliana: Smith-Morra, 1.e4 c5 2.d4 cxd4"]
+[ECO "B21"]
+[PlyCount "153"]
+
+1.e4 c5 2.d4 cxd4 3.Qxd4 Nc6 4.Qe3 Nf6 $201 5.Nc3 Ng4 6.Qg3 Nf6 7.Bc4 Nb4 8.Kd1 
+Nc6 9.Bg5 Na5 10.Bd3 Qb6 11.b3 Qc5 12.Nge2 h6 13.Bxf6 gxf6 $201 14.h4  (14.Nd5  {porta
+al vantaggio di 3 punti} ) 14...d6 15.Kd2 Bd7 16.Nd5 h5 17.Nec3 O-O-O 18.Be2 f5 
+19.Bf3 Qd4+ 20.Kc1 fxe4 $201 21.Bxe4 Nc6 22.Kb2 Qg7 23.Qf3 Nd4 24.Qd1 f5 25.Bf3 
+e6 26.Nf4 Nb5 27.Qd2 Qxc3+ 28.Qxc3+ Nxc3 29.Kxc3 Bg7+ 30.Kb4 Bxa1 31.Rxa1 e5 $201 32.Nd5 
+e4 33.Be2 b6 34.Rd1 Kb8 35.Nf6 Be6 36.Nxh5 a5+ 37.Kb5 Kc7 38.g3 Bd7+ 39.Kc4 Rdg8 
+40.Nf4 b5+ 41.Kd4 Kb6 $201 42.Nd5+ Kb7 43.Rg1 Rc8 44.c3 Ka7 45.c4 bxc4 46.Bxc4 Rc5 
+47.Ne3 Rhc8  {il pedone passante sulla colonna h è un controgioco sufficiente per
+pareggiare adesso} $201 48.Bd5 Rb5 49.h5 Rb6 50.h6 Rh8 51.Rh1 Rc8 52.h7 Rh8 53.Bg8 
+Rb7  {torre chiusa, adesso bianco è finalmente in vantaggio posizionale} $201 54.Nd5 
+Bc8 55.Nf4 Bd7 ??  (55...Rg7 ) 56.Ng6 e3 57.Kxe3 Bc6 58.f3 f4+ 59.Kxf4 Rb4+ 60.Ke3 
+Rxh7 61.Rxh7+ Kb8  {ormai la partita vinta, più di 6 punti di vantaggio} $201 62.f4 
+d5 63.f5 Rg4 64.Kf3 Re4 65.f6 d4 66.f7 Re3+ 67.Kf4 Rf3+ 68.Kg4 Be4  {scacco matto
+in 9 mosse} $201 69.Nf4 Rxf4+ 70.gxf4 Bxh7 71.Bxh7 Kc7 72.f8=Q Kc6 73.Qd8 Kb5 74.Qd6 
+a4 75.Bd3+ Ka5 76.Qb8 axb3 77.Qb5+ $201 1-0
+
+[Event "-"]
+[Site "-"]
+[Date "2010.07.12"]
+[White "Chessmaster"]
+[Black "Yura"]
+[Result "*"]
+[Opening "Sicilian: Open, 2...Nc6, 4...d6"]
+[ECO "B32"]
+[PlyCount "38"]
+
+1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nc6 5.Nxc6 bxc6 6.Bd3 g6 7.O-O Bg7 8.c3 Nf6 9.Be3 
+O-O 10.Nd2 c5 11.Qb3 Qb6 12.Qxb6 axb6 13.Rfd1 Ba6 14.Bxa6 Rxa6 15.a4 Rfa8 16.b3 
+b5 17.e5 Nd5 18.Ne4 Nxe3 19.fxe3 Bxe5  {2° pedone bianco non è salvabile} $201 *
+
+[Event "-"]
+[Site "-"]
+[Date "2010.08.12"]
+[White "Yura"]
+[Black "Chessmaster"]
+[Result "0-1"]
+[Opening "Partita di Donna: 2.Cf3 Af5"]
+[ECO "D02"]
+[PlyCount "143"]
+
+1.Nf3 d5 2.d4 Bf5 3.Nbd2 Nc6 4.c4 Nf6 5.cxd5 Qxd5 6.e3 b5 7.Qb3 Qxb3 8.Nxb3 a6 9.Be2 
+e6 10.O-O Bd6 11.h3 O-O 12.Nc5 Nb4 13.Bd1 Nc2 14.Bxc2 Bxc2 15.Bd2 Nd5 16.Rfc1 Bg6 
+17.Ne5 Bxe5 18.dxe5 Rfd8 19.Bc3 Nxc3 20.Rxc3 Rd2 21.b3 Bf5 22.f4 b4 23.Rc4 a5 24.a3 
+bxa3 25.Rxa3 Rd1+ 26.Kf2 c6 27.Nb7 Rd2+ 28.Kf3 Bd3 29.Rxc6 Be2+ 30.Ke4 Bb5 31.Rc5 
+Bd3+ 32.Kf3 Be2+ 33.Kg3 Bf1 34.Raxa5 Rb8 35.Nd6 Rxg2+ 36.Kh4 Rh2 37.Rc8+  (37.Ra7 
+Rxh3+ 38.Kg4 Rxe3 39.b4 Be2+ 40.Kh4 Rf3 41.Rxf7 g6 42.Rcc7 h6 43.Rg7+ Kh8 44.Rxg6 
+Rxf4+ 45.Kg3 Rf3+ 46.Kg2 h5 47.b5 Rg8 48.Rxg8+ Kxg8 49.b6 Rb3 50.b7 Bf3+ 51.Kf2 
+Bxb7 52.Nxb7 h4 53.Nd6 h3 54.Rc1 Rb2+ 55.Kg3 Rb3+ 56.Kh2 Kg7 57.Rg1+ Kh7 58.Rg3 
+Rxg3 59.Kxg3 h2 60.Kxh2 $201 ) 37...Rxc8 38.Nxc8 Rxh3+ 39.Kg4 Rxe3 40.Nd6 Be2+ 41.Kh4 
+Kf8 42.Ra8+ Ke7 43.b4 f5 44.b5 Rb3 45.Rb8 Rb2 46.b6 Rb4 47.b7 Rxf4+ 48.Kg3 Rf3+ 
+49.Kg2 Kd7 50.Rc8 Rb3 51.b8=Q Rxb8 52.Rxb8 Ke7 53.Rh8 h6 54.Rg8 g5 55.Rh8 h5 56.Kf2 
+Bd1 57.Kg3 f4+ 58.Kf2 Bc2 59.Rxh5 g4 60.Rg5 Bd1 61.Rg7+ Kd8 62.Rf7 f3 63.Kg3 Be2 
+64.Ne4 Bd3 65.Nf2 Ke8 66.Rf6 Be2 67.Kxg4 Ke7 68.Kg3 Kd7 69.Ne4 Kc6 70.Rxe6+ Kd5 
+71.Ng5 f2 72.Kxf2 $201 0-1
+
+[Event "-"]
+[Site "Munich, Germany"]
+[Date "2012.10.11"]
+[White "Yury Fedorov"]
+[Black "Chess Titans - Level 5"]
+[Result "1-0"]
+[Opening "Francese: Spinta, 5.Cf3 Db6 6.a3 c4"]
+[ECO "C02"]
+[PlyCount "65"]
+
+1.e4 e6 2.d4 d5 3.e5 c5 4.c3 Nc6 5.Nf3 Qb6 6.a3 c4 7.Be2 Na5 8.Nbd2 $201 8...Nb3 
+9.Nxb3 Qxb3 10.Qxb3 cxb3 11.Nd2 f6 12.exf6 gxf6 13.Nxb3 Bd6 14.O-O h6 15.Be3 Bd7 
+16.Nc5 b6 17.Nxd7 $201 17...O-O-O 18.Nxb6+ axb6 19.c4 Ne7 20.Rac1 dxc4 21.Rxc4+ 
+Bc7 22.Rc3 Kb8 23.Rfc1 Nd5 24.Rc6 Bd6 25.Bf3 Nxe3 26.fxe3 e5 $201 27.Rxb6+ Ka7 28.Rb7+ 
+Ka6 29.Rc4 Ka5 30.b3 Bb4 31.axb4+  (31.Rcxb4 e4 32.Ra7+ ) 31...Ka6 32.b5+ Ka5 33.Ra4+ 
+$201 1-0
+
